@@ -62,3 +62,5 @@ export async function toPdf(name, title, sub, sheets) {
 export const exporter = (btn, fn) => { if (btn) btn.onclick = async () => { btn.disabled = true; try { await fn() } catch (e) { console.error(e); say(L('export_e')) } btn.disabled = false } };
 /* Zweimal eingegebenes neues Passwort */
 export const newPw = () => `<label>${L('pw_new')}<input name="password" type="password" autocomplete="new-password" required></label><label>${L('pw_rep')}<input name="again" type="password" autocomplete="new-password" required></label><p class="mut" style="margin:10px 0 0">${L('pw_hint')}</p>`, samePw = v => { if (v.password !== v.again) throw Object.assign(new Error(), { text: L('pw_diff') }) };
+/* Objekte nach Nummer aufsteigend, bei gleicher Nummer nach Buchstaben */
+export const byNumber = (a, b) => (parseInt(a.replace(/\D/g, '')) || 0) - (parseInt(b.replace(/\D/g, '')) || 0) || a.localeCompare(b);

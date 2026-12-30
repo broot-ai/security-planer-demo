@@ -56,7 +56,7 @@ h2{font-size:18px;letter-spacing:-.01em}.kp{display:grid;grid-template-columns:r
 @media(max-width:700px){main{padding-top:18px}.kp>div{padding:14px}.kp b{font-size:24px}.box{padding:16px}.bars>*{grid-template-columns:92px 1fr 66px;gap:8px}.cal{gap:3px}.cal div{min-height:62px;padding:3px;border-radius:7px}.cal .tg{font-size:9.5px;padding:1px 0;border-radius:4px;letter-spacing:-.02em}.fl{grid-template-columns:1fr 1fr}.dt td,.dt th{padding:10px}}
 @media(max-width:479px){.top>.br span{display:none}.top{gap:10px}}
 [dir=rtl] .pref{direction:rtl}
-.ac .row{flex-wrap:nowrap;justify-content:flex-end}@media(max-width:700px){.sf td:nth-child(n+2):not(:last-child),.sf th:nth-child(n+2):not(:last-child){display:none}}
+.ac .row{flex-wrap:nowrap;justify-content:flex-end}@media(max-width:700px){.sf td:nth-child(n+2):nth-last-child(n+3),.sf th:nth-child(n+2):nth-last-child(n+3){display:none}.ml{grid-column:1/-1}}
 /* ---------- Wochenplan: die ganze Woche passt in die Breite, gescrollt wird nur die Seite ---------- */
 .mx{container-type:inline-size;overflow:clip;max-height:none}.mx th{top:0;padding:10px 3px}.mx th em i{font-style:normal}.mx td{padding:7px 3px}.mx .name{width:176px;padding-inline-start:14px;padding-inline-end:6px}.mx .hr{width:70px}.mx .o{padding:0}
 @media(max-width:1099px){.mx th{top:var(--top,59px)}}
@@ -77,5 +77,9 @@ h2{font-size:18px;letter-spacing:-.01em}.kp{display:grid;grid-template-columns:r
 @container (max-width:620px){.mx .v-o tbody .name{width:auto;grid-column:1/-1;padding:7px 0 2px 8px}.sls{gap:3px}.sl{font-size:9.8px;padding:0 2px;text-align:center;height:29px;min-height:29px;letter-spacing:-.03em;font-weight:650}.sl bdi{text-overflow:clip}[dir=rtl] .mx .v-o tbody .name{padding:7px 8px 2px 0}}
 @media(min-width:701px){#find{width:270px}}.sl{letter-spacing:-.01em}
 @container (max-width:1060px){.mx .sl{font-size:12px;padding:0 6px}}@container (max-width:860px){.mx .sl{font-size:11.5px;padding:0 5px}}@container (max-width:620px){.mx .sl{font-size:9.8px;padding:0 2px}}
+.ml{color:var(--mut);font-size:13.5px}.mn{flex-wrap:nowrap;margin-top:4px}.ml .mn select{margin:0;flex:1}.mn .ic{flex:none;font-size:20px}
+/* Vor- und Nachname stehen vollstaendig im Feld, bei Bedarf in mehreren Zeilen */
+.mx .sl{height:auto;min-height:36px;white-space:normal;line-height:1.16;padding-block:3px;overflow:visible;text-overflow:clip}.mx .sl bdi{overflow:visible;text-overflow:clip;overflow-wrap:break-word}.mx .sl span{display:inline-block;max-width:100%}
+@container (max-width:620px){.v-o tbody tr{grid-template-rows:auto auto auto;row-gap:3px}.v-o tbody td:not(.name){grid-row:2/4;display:grid;grid-template-rows:subgrid;padding-block:0}.v-o .sls{display:contents}.mx .sl{min-height:28px;font-size:9.2px;line-height:1.12;padding:3px 0}.mx .sl span{display:block}}
 
 #demo{margin-top:0;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;padding:7px clamp(16px,2.4vw,36px);background:var(--db);border-bottom:1px solid var(--dl);font-size:13.5px}#demo button{min-height:32px;padding:2px 12px;font-size:13px}@media(min-width:1100px){.shell{grid-template-rows:auto auto 1fr}}
