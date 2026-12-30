@@ -43,6 +43,17 @@ top|Meiste Stunden im {0}|Most hours in {0}|Больше всего часов, 
 objs|Objekte|Posts|Объекты|المواقع
 objs_m|Objekte im {0}|Posts in {0}|Объекты, {0}|المواقع، {0}
 all|Alle|All|Все|الكل
+find_o|Objekt oder Mitarbeiter suchen|Find a post or person|Найти объект или работника|ابحث عن موقع أو موظف
+legend_o|Auf einen freien Platz tippen und einen Mitarbeiter wählen.|Tap an open slot and choose a person.|Нажмите на место и выберите работника.|اضغط على مكان شاغر واختر موظفًا.
+v_view|Ansicht|View|Вид|العرض
+g_want|Eingeplant, noch ohne Objekt|Scheduled, no post yet|Стоит в смене, без объекта|مجدول، بلا موقع
+g_free|Verfügbar|Available|Доступны|متاح
+g_off|Hat frei|Day off|Выходной|في إجازة
+g_busy|Schon eingeteilt|Already assigned|Уже поставлены|تم تعيينهم
+clear_s|Platz leeren|Clear slot|Освободить место|إفراغ المكان
+week_N|Für alle Nächte dieser Woche|For every night this week|На все ночи этой недели|لكل ليالي هذا الأسبوع
+week_D|Für Freitag bis Sonntag|For Friday to Sunday|С пятницы по воскресенье|من الجمعة إلى الأحد
+put_n|{0}: {1} Schichten eingeteilt, {2} nicht möglich|{0}: {1} shifts assigned, {2} not possible|{0}: поставлено смен {1}, не вышло {2}|{0}: تم تعيين {1} وردية، تعذّر {2}
 show_all|Alle anzeigen|Show all|Показать все|عرض الكل
 none_today|Heute sind keine Schichten eingeteilt.|No shifts are assigned today.|На сегодня смен нет.|لا توجد ورديات اليوم.
 none_data|Keine Schichten in diesem Zeitraum.|No shifts in this period.|За этот период смен нет.|لا توجد ورديات في هذه الفترة.
